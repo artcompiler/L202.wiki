@@ -10,6 +10,36 @@ Takes in a string specifying a URL to specify the raw data of the graph. All fun
 
 1. _Data must be a URL._
 
+#### Schema
+
+`{
+	"title": "*",
+	"description": "Nodes in the data structure can have any name besides '_'.",
+	"type": "object",
+	"properties": {
+		"_": {
+			"type": "object",
+			"description": "metadata node to be omitted from the output.",
+			"properties": {
+				"name": {
+					"type": "string",
+					"description": "If specified, the string used for the label of the parent cell instead of the key."
+				},
+				"title": {
+					"type": "string",
+					"description": "If specified, sets tooltip text for the parent cell."
+				},
+				"value": {
+					"type": "string",
+					"description": "If specified, overrides the value for the parent cell."
+				}
+			},
+			"required":
+		}
+	},
+	"required":
+}`
+
 ---
 
 # icicle

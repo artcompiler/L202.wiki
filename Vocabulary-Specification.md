@@ -150,11 +150,11 @@ Sets the given icicle graph to originate from the left of the frame rather than 
 
 # rotate
 
-**rotate** number object -> object
+**rotate** number | string object -> object
 
 #### Definition
 
-Sets the rotation in degrees of the given sunburst graph.
+Sets the rotation in degrees of the given sunburst graph. Rotate can also take the string 'free' as an argument, allowing rotation of the graph in realtime by scrolling.
 
 #### Examples
 

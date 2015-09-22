@@ -239,6 +239,38 @@ Takes in a string specifying a brewer palette and outputs a list of colors to be
 `brewer "green"`
 > `["#f7fcf5","#e5f5e0","#c7e9c0","#a1d99b","#74c476","#41ab5d","#238b45","#006d2c","#00441b"]`
 
+### Brewer Color Options
+* yellow green
+* yellow green blue
+* green blue
+* blue green
+* purple blue green
+* purple blue
+* blue purple
+* red purple
+* purple red
+* orange red
+* yellow orange red
+* yellow orange brown
+* purple
+* blue
+* green
+* orange
+* red
+* grey
+* purple orange
+* brown bluegreen
+* purple green
+* pink yellowgreen
+* red blue
+* red grey
+* red yellow blue
+* red yellow green
+* spectral
+* dark
+* pastel
+* accent
+
 #### Errors
 
 1. _Unrecognized color._

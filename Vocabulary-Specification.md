@@ -32,11 +32,11 @@ Takes in a string specifying a URL to specify the raw data of the graph. All fun
 				"value": {
 					"type": "string",
 					"description": "If specified, overrides the value for the parent cell."
-				}
+				},
 				"link": {
 					"type": "string",
 					"description": "If specified, opens a window with the specified URL when the parent cell is clicked."
-				}
+				},
 				"image": {
 					"type": "string",
 					"description": "If specified, overrides the label with the specified svg image."

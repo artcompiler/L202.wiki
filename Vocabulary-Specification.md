@@ -384,7 +384,7 @@ Highlight takes in a parameter specifying which cells to highlight - only 'leaf'
 
 #### Definition
 
-Takes in parameters and gives the cells of the specified graph labels according to these parameters. The labels may be of the cell's key, value, or both.
+Takes in parameters and gives the cells of the specified graph labels according to these parameters. The labels may be of the cell's key, value, or both. This also toggles image labels if they are present in the metadata.
 
 #### Examples
 

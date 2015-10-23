@@ -358,7 +358,7 @@ Takes in a string specifying a brewer palette and outputs a list of colors to be
 
 #### Tests
 
-- [ ] Test all color options
+- [x] Test all color options
 
 ---
 
@@ -394,7 +394,7 @@ Takes in a color or list of colors and sets the colors of the specified graph.
 - [x] color with correct mixed color array
 - [x] color with incorrect versions of the above
 - [x] color with mixed versions of the above
-- [ ] color with empty array
+- [x] color with empty array
 
 ---
 
@@ -482,12 +482,12 @@ Highlight takes in a parameter specifying which cells to highlight - only 'leaf'
 #### Tests
 
 - [x] test all keywords
-- [ ] test with invalid keywords
+- [x] test with invalid keywords
 - [x] highlight "all" [5, 2000]
 - [x] highlight "all" [2000, 5]
 - [x] test with all color combinations
-- [ ] test with more ranges than colors
-- [ ] test with more colors than ranges
+- [x] test with more ranges than colors
+- [x] test with more colors than ranges
 
 ---
 
@@ -516,7 +516,7 @@ Takes in parameters and gives the cells of the specified graph labels according 
 
 - [x] test name, image, and value keywords
 - [x] test all array combinations
-- [ ] test with invalid keyword
+- [x] test with invalid keyword
 
 ---
 
